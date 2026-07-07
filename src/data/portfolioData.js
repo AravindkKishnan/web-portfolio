@@ -7,7 +7,7 @@ export const portfolioData = {
       "JAVA DEVELOPER",
     ],
     location: "Chennai",
-    bio: "Passionate software engineer with 6+ years of experience crafting high-performance web applications, scalable cloud microservices, and elegant user interfaces. Dedicated to clean code, performance optimization, and intuitive user experiences.",
+    bio: "Aspiring software developer with a strong foundation in Java, Spring Boot, and React. Passionate about building clean, efficient applications and eager to contribute to collaborative projects. Skilled in problem‑solving, adaptable to new technologies, and motivated to grow as part of an innovative team.",
     email: "aravind04krishnan@gmail.com",
     phone: "8754315361",
     github: "https://github.com/AravindkKishnan",
@@ -24,11 +24,12 @@ export const portfolioData = {
   ],
   skills: {
     frontend: [
-       { name: "JAVA+ SPRINGBOOT  DEVELOPER ", level: 88, icon: "bi-box" },
+       { name: "JAVA+ SPRINGBOOT ", level: 88, icon: "bi-box" },
       { name: "React", level: 95, icon: "bi-react" },
       { name: "JavaScript", level: 92, icon: "bi-filetype-js" },
       { name: "HTML5 / CSS3", level: 95, icon: "bi-filetype-html" },
-      { name: "Bootstrap 5 / Tailwind", level: 90, icon: "bi-bootstrap" }
+      { name: "Bootstrap 5", level: 90, icon: "bi-bootstrap" },
+      {name:"Postgres",level:90,icon:"bi-bootstrap"}
      
     ],
     // backend: [
@@ -54,7 +55,7 @@ export const portfolioData = {
       shortDesc: "Real-time server health and cloud infrastructure monitoring platform with customizable telemetry widgets.",
       fullDesc: "CloudPulse provides DevOps teams with real-time insights into cloud microservice architectures. Built with React and Node.js WebSocket pipelines, it handles over 50,000 live metrics per second with sub-100ms updates.",
       tags: ["React", "Bootstrap", "Node.js", "WebSockets", "Chart.js"],
-      image: "C:\Users\aravi\Documents\projects\portfolio-new\src\assets\Copilot_20260630_134338.png",
+      image: "",
       liveUrl: "https://example.com",
       githubUrl: "https://github.com",
       featured: true
@@ -108,41 +109,6 @@ export const portfolioData = {
     //   githubUrl: "https://github.com",
     //   featured: false
     // }
-  ],
-  experience: [
-    {
-      role: "Lead Full-Stack Software Engineer",
-      company: "Apex Innovations Inc.",
-      period: "2023 - Present",
-      location: "San Francisco, CA",
-      description: "Architecting enterprise SaaS solutions, mentoring junior engineers, and leading frontend architecture migration to React 18 & modern design systems.",
-      highlights: [
-        "Boosted application load speeds by 42% through code-splitting and asset optimization.",
-        "Engineered micro-frontend modules served to 200k+ active daily users."
-      ]
-    },
-    {
-      role: "Senior Frontend Engineer",
-      company: "Vanguard Tech Solutions",
-      period: "2021 - 2023",
-      location: "San Jose, CA",
-      description: "Built interactive web dashboards and component libraries utilizing React, Bootstrap, and Redux Toolkit.",
-      highlights: [
-        "Developed custom design system components standardizing UI across 5 core company products.",
-        "Integrated comprehensive unit and e2e testing, increasing code coverage to 90%."
-      ]
-    },
-    {
-      role: "Web Developer",
-      company: "PixelCraft Digital Agency",
-      period: "2019 - 2021",
-      location: "Oakland, CA",
-      description: "Delivered custom client websites, web portals, and e-commerce web applications with responsive mobile-first UI.",
-      highlights: [
-        "Created over 25 client websites on tight deadlines with 100% satisfaction rates.",
-        "Implemented accessibility (WCAG 2.1 AA) compliance across all client deliverables."
-      ]
-    }
   ],
   education: [
     {

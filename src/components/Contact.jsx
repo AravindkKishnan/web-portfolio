@@ -43,7 +43,7 @@ export default function Contact() {
           <h2 className="display-5 fw-bold text-white">
             Let's Build Something <span className="gradient-text">Great Together</span>
           </h2>
-          <p className="text-muted mx-auto" style={{ maxWidth: '600px' }}>
+          <p className="text-custom mx-auto" style={{ maxWidth: '600px' }}>
             Have a project idea, job opportunity, or just want to connect? Send me a message!
           </p>
         </div>
@@ -58,7 +58,7 @@ export default function Contact() {
                     <i className="bi bi-envelope-at"></i>
                   </div>
                   <div>
-                    <div className="small text-muted">Email Address</div>
+                    <div className="small text-custom">Email Address</div>
                     <div className="fw-bold text-white text-break">{portfolioData.personalInfo.email}</div>
                   </div>
                 </div>
@@ -77,7 +77,7 @@ export default function Contact() {
                     <i className="bi bi-telephone"></i>
                   </div>
                   <div>
-                    <div className="small text-muted">Phone Number</div>
+                    <div className="small text-custom">Phone Number</div>
                     <div className="fw-bold text-white">{portfolioData.personalInfo.phone}</div>
                   </div>
                 </div>
@@ -95,7 +95,7 @@ export default function Contact() {
                   <i className="bi bi-geo-alt"></i>
                 </div>
                 <div>
-                  <div className="small text-muted">Location</div>
+                  <div className="small text-custom">Location</div>
                   <div className="fw-bold text-white">{portfolioData.personalInfo.location}</div>
                 </div>
               </div>
@@ -103,7 +103,7 @@ export default function Contact() {
           </div>
 
           {/* Right Column: Contact Form */}
-          <div className="col-lg-7">
+          {/* <div className="col-lg-7">
             <div className="glass-card p-4 p-md-5">
               {submitted ? (
                 <div className="text-center py-5">
@@ -111,13 +111,13 @@ export default function Contact() {
                     <i className="bi bi-check-lg fs-1"></i>
                   </div>
                   <h3 className="h4 text-white fw-bold mb-2">Message Sent Successfully!</h3>
-                  <p className="text-muted">Thank you for reaching out. I'll get back to you within 24 hours.</p>
+                  <p className="text-custom">Thank you for reaching out. I'll get back to you within 24 hours.</p>
                 </div>
               ) : (
                 <form onSubmit={handleSubmit}>
                   <div className="row g-3">
                     <div className="col-md-6">
-                      <label className="form-label text-muted small fw-semibold">Your Name *</label>
+                      <label className="form-label text-custom small fw-semibold">Your Name *</label>
                       <input 
                         type="text" 
                         name="name" 
@@ -129,7 +129,7 @@ export default function Contact() {
                       />
                     </div>
                     <div className="col-md-6">
-                      <label className="form-label text-muted small fw-semibold">Your Email *</label>
+                      <label className="form-label text-custom small fw-semibold">Your Email *</label>
                       <input 
                         type="email" 
                         name="email" 
@@ -141,7 +141,7 @@ export default function Contact() {
                       />
                     </div>
                     <div className="col-12">
-                      <label className="form-label text-muted small fw-semibold">Subject</label>
+                      <label className="form-label text-custom small fw-semibold">Subject</label>
                       <input 
                         type="text" 
                         name="subject" 
@@ -152,7 +152,7 @@ export default function Contact() {
                       />
                     </div>
                     <div className="col-12">
-                      <label className="form-label text-muted small fw-semibold">Your Message *</label>
+                      <label className="form-label text-custom small fw-semibold">Your Message *</label>
                       <textarea 
                         name="message" 
                         rows="4" 
@@ -163,16 +163,12 @@ export default function Contact() {
                         placeholder="Tell me about your project or inquiry..."
                       ></textarea>
                     </div>
-                    <div className="col-12 mt-4">
-                      <button type="submit" className="btn btn-gradient w-100 py-3 d-flex align-items-center justify-content-center gap-2">
-                        Send Message <i className="bi bi-send-fill"></i>
-                      </button>
-                    </div>
+                  
                   </div>
                 </form>
-              )}
-            </div>
-          </div>
+              )} */}
+            {/* </div>
+          </div> */}
         </div>
       </div>
     </section>

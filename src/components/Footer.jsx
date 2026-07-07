@@ -28,19 +28,19 @@ export default function Footer() {
             <div className="fw-bold text-white fs-5">
               {portfolioData.personalInfo.name.split(' ')[0]}<span className="gradient-text">.dev</span>
             </div>
-            <div className="small text-muted">
+            <div className="small text-custom">
               © {new Date().getFullYear()} {portfolioData.personalInfo.name}. All rights reserved. Built with React & Bootstrap.
             </div>
           </div>
 
           <div className="d-flex gap-3 fs-5">
-            <a href={portfolioData.personalInfo.github} target="_blank" rel="noreferrer" className="text-muted text-hover-white">
+            <a href={portfolioData.personalInfo.github} target="_blank" rel="noreferrer" className="text-custom text-hover-white">
               <i className="bi bi-github"></i>
             </a>
-            <a href={portfolioData.personalInfo.linkedin} target="_blank" rel="noreferrer" className="text-muted text-hover-white">
+            <a href={portfolioData.personalInfo.linkedin} target="_blank" rel="noreferrer" className="text-custom text-hover-white">
               <i className="bi bi-linkedin"></i>
             </a>
-            <a href={portfolioData.personalInfo.twitter} target="_blank" rel="noreferrer" className="text-muted text-hover-white">
+            <a href={portfolioData.personalInfo.twitter} target="_blank" rel="noreferrer" className="text-custom text-hover-white">
               <i className="bi bi-twitter-x"></i>
             </a>
           </div>

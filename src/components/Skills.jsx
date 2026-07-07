@@ -20,7 +20,7 @@ export default function Skills() {
           <h2 className="display-5 fw-bold text-white">
             Tools & Technologies I <span className="gradient-text">Master</span>
           </h2>
-          <p className="text-muted mx-auto" style={{ maxWidth: '600px' }}>
+          <p className="text-custom mx-auto" style={{ maxWidth: '600px' }}>
             A comprehensive breakdown of my technical proficiency across modern web frameworks, cloud infrastructures, and developer tools.
           </p>
         </div>
@@ -32,7 +32,7 @@ export default function Skills() {
               key={cat.id}
               onClick={() => setActiveTab(cat.id)}
               className={`btn btn-lg d-flex align-items-center gap-2 px-4 py-2 rounded-4 transition ${
-                activeTab === cat.id ? 'btn-gradient shadow' : 'btn-glass text-muted'
+                activeTab === cat.id ? 'btn-gradient shadow' : 'btn-glass text-custom'
               }`}
             >
               <i className={`bi ${cat.icon}`}></i>

@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { portfolioData } from '../data/portfolioData';
 import ProjectModal from './ProjectModal';
+import image from '../assets/LOG-AI ST.png'
 
 export default function Projects() {
   const [filter, setFilter] = useState('All');
@@ -18,7 +19,7 @@ export default function Projects() {
           <h2 className="display-5 fw-bold text-white">
             Featured <span className="gradient-text">Projects & Work</span>
           </h2>
-          <p className="text-muted mx-auto" style={{ maxWidth: '600px' }}>
+          <p className="text-custom mx-auto" style={{ maxWidth: '600px' }}>
             Explore a curation of web applications, SaaS platforms, and developer tools I've engineered.
           </p>
         </div>
@@ -52,7 +53,7 @@ export default function Projects() {
     <div className="glass-card h-100 d-flex flex-column overflow-hidden group">
       <div className="position-relative overflow-hidden" style={{ height: '220px' }}>
         <img 
-          src={portfolioData.projects[0].image} 
+          src={image} 
           alt={portfolioData.projects[0].title} 
           className="w-100 h-100 object-fit-cover"
         />
@@ -60,7 +61,7 @@ export default function Projects() {
 
       <div className="p-4 flex-grow-1">
         <h3 className="h5 text-white fw-bold mb-2">{portfolioData.projects[0].title}</h3>
-        <p className="text-muted small mb-3">{portfolioData.projects[0].shortDesc}</p>
+        <p className="text-custom small mb-3">{portfolioData.projects[0].shortDesc}</p>
 
         <button 
           onClick={() => setSelectedProject(portfolioData.projects[0])}

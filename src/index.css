@@ -15,6 +15,7 @@
   --primary-glow: rgba(99, 102, 241, 0.4);
   --secondary: #a855f7;
   --accent: #06b6d4;
+  --spec:rgb(232, 214, 214);
   
   --text-main: #f1f5f9;
   --text-muted: #94a3b8;
@@ -47,6 +48,7 @@ body {
 h1, h2, h3, h4, h5, h6, .font-heading {
   font-family: var(--font-heading);
   letter-spacing: -0.02em;
+
 }
 
 /* Gradient Text */
@@ -269,3 +271,8 @@ h1, h2, h3, h4, h5, h6, .font-heading {
 .animate-float {
   animation: float 4s ease-in-out infinite;
 }
+
+.text-custom {
+  color: var(--spec); /* cyan accent */
+}
+

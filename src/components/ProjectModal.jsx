@@ -30,7 +30,7 @@ export default function ProjectModal({ project, onClose }) {
 
             <h3 className="h3 text-white fw-bold mb-3">{project.title}</h3>
             
-            <p className="text-muted leading-relaxed mb-4 fs-6">
+            <p className="text-custom leading-relaxed mb-4 fs-6">
               {project.fullDesc}
             </p>
 

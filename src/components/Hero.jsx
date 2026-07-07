@@ -51,7 +51,7 @@ export default function Hero() {
               I am a <span className="text-white fw-bold border-bottom border-primary border-2 pb-1">{displayedText}</span>
               <span className="text-primary animate-pulse">|</span>
             </h2>
-            <p className="lead text-muted mb-4 pe-lg-5">
+            <p className="lead text-custom mb-4 pe-lg-5">
               {portfolioData.personalInfo.bio}
             </p>
             
@@ -64,18 +64,16 @@ export default function Hero() {
               </button>
             </div>
 
-            <div className="d-flex align-items-center justify-content-center justify-content-lg-start gap-4 text-muted pt-2">
+            <div className="d-flex align-items-center justify-content-center justify-content-lg-start gap-4 text-custom pt-2">
               <span className="small text-uppercase tracking-wider">Connect with me:</span>
               <div className="d-flex gap-3 fs-5">
-                <a href={portfolioData.personalInfo.github} target="_blank" rel="noreferrer" className="text-muted text-hover-white transition">
+                <a href={portfolioData.personalInfo.github} target="_blank" rel="noreferrer" className="text-custom text-hover-white transition">
                   <i className="bi bi-github"></i>
                 </a>
-                <a href={portfolioData.personalInfo.linkedin} target="_blank" rel="noreferrer" className="text-muted text-hover-white transition">
+                <a href={portfolioData.personalInfo.linkedin} target="_blank" rel="noreferrer" className="text-custom text-hover-white transition">
                   <i className="bi bi-linkedin"></i>
                 </a>
-                <a href={portfolioData.personalInfo.twitter} target="_blank" rel="noreferrer" className="text-muted text-hover-white transition">
-                  <i className="bi bi-twitter-x"></i>
-                </a>
+                
               </div>
             </div>
           </div>
