@@ -53,6 +53,14 @@ export default function Navbar() {
           </span>
           <span>{portfolioData.personalInfo.name.split(' ')[0]}<span className="gradient-text">.dev</span></span>
         </a>
+          <a 
+            href="/Resume.pdf" 
+            download 
+            className="btn btn-sm btn-gradient text-white px-3 py-2 fs-6"
+            aria-label="Download Resume"
+          >
+            <i className="bi bi-file-earmark-pdf me-2"></i> Resume
+          </a>
 
         <button 
           className="navbar-toggler border-0 text-white shadow-none" 

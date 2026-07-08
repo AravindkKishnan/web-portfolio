@@ -32,20 +32,6 @@ export const portfolioData = {
       {name:"Postgres",level:90,icon:"bi-bootstrap"}
      
     ],
-    // backend: [
-    //   { name: "Node.js / Express", level: 90, icon: "bi-server" },
-    //   { name: "Python / Django / FastApi", level: 82, icon: "bi-filetype-py" },
-    //   { name: "RESTful APIs & GraphQL", level: 92, icon: "bi-diagram-3" },
-    //   { name: "PostgreSQL / MongoDB", level: 85, icon: "bi-database" },
-    //   { name: "Redis Caching", level: 80, icon: "bi-lightning-charge" }
-    // ],
-    // devops: [
-    //   { name: "Docker & Kubernetes", level: 80, icon: "bi-box-seam" },
-    //   { name: "AWS / Google Cloud", level: 85, icon: "bi-cloud-check" },
-    //   { name: "CI/CD (GitHub Actions)", level: 88, icon: "bi-git" },
-    //   { name: "Git / Version Control", level: 95, icon: "bi-code-branch" },
-    //   { name: "Jest / Cypress / Testing", level: 84, icon: "bi-check2-square" }
-    // ]
   },
   projects: [
     {
