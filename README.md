@@ -11,7 +11,7 @@ I’m a Mechanical Engineering graduate turned software developer, passionate ab
 - **Log Tracker:** Real‑time logging system using React
 - **Portfolio Website:** Built with React + Vite, deployed on GitHub Pages    
 ## 🌐 Live Portfolio  
-👉 [View Portfolio](https://your-live-link.co)  
+👉 [View Portfolio](https://aravindkkishnan.github.io/web-portfolio/)  
 ## 📫 Connect With Me  
 - LinkedIn: [Aravind Krishnan](https://www.linkedin.com/in/r-aravind-krishnan-19317a225/?isSelfProfile=true)  
 - GitHub: [@AravindkKishnan](https://github.com/AravindkKishnan)  
