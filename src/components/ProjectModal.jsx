@@ -16,7 +16,7 @@ export default function ProjectModal({ project, onClose }) {
             />
             <button 
               type="button" 
-              className="btn-close btn-close-white position-absolute top-0 end-0 m-3 p-2 bg-dark rounded-circle" 
+              className="btn-close btn-close-white position-absolute top-0 end-0 m-3 rounded-circle" 
               aria-label="Close" 
               onClick={onClose}
             ></button>

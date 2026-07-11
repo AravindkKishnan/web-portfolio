@@ -276,3 +276,13 @@ h1, h2, h3, h4, h5, h6, .font-heading {
   color: var(--spec); /* cyan accent */
 }
 
+.btn-close-custom {
+  background-color: #f8f9fa; /* light background */
+}
+
+/* Dark mode */
+@media (prefers-color-scheme: dark) {
+  .btn-close-custom {
+    background-color: #99d91a; /* dark background */
+  }
+}

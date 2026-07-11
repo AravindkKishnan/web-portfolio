@@ -24,20 +24,6 @@ export default function Projects() {
           </p>
         </div>
 
-        {/* Filter Pill Controls */}
-        {/* <div className="d-flex justify-content-center gap-2 mb-5 flex-wrap">
-          {categories.map((cat) => (
-            <button
-              key={cat}
-              onClick={() => setFilter(cat)}
-              className={`filter-btn ${filter === cat ? 'active' : ''}`}
-            >
-              {cat}
-            </button>
-          ))}
-        </div> */}
-
-
         <div className="d-flex justify-content-center gap-2 mb-5 flex-wrap">
   <button
     onClick={() => setFilter('All')}

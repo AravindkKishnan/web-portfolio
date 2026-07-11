@@ -8,7 +8,7 @@ export default function About() {
             <div className="glass-card p-4 p-md-5 h-100 d-flex flex-column justify-content-between">
               <div>
                 <h3 className="h4 text-white fw-bold mb-3 d-flex align-items-center gap-2">
-                  <i className="bi bi-terminal text-primary"></i> Software Engineering Philosophy
+                  <i className="bi bi-terminal text-primary"></i>About Me 
                 </h3>
                 <p className="text-custom leading-relaxed mb-3">
                  I’m passionate about learning new technologies and exploring how software engineering blends science with creativity. I enjoy building reliable backend APIs as much as designing smooth, responsive interfaces that make technology enjoyable. My goal is to create solutions that are both technically strong and user‑friendly.  

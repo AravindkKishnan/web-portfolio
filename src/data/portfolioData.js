@@ -36,6 +36,8 @@ export const portfolioData = {
       fullDesc: "CloudPulse provides DevOps teams with real-time insights into cloud microservice architectures. Built with React and Node.js WebSocket pipelines, it handles over 50,000 live metrics per second with sub-100ms updates.",
       tags: ["React", "Bootstrap", "Node.js", "WebSockets", "Chart.js"],
       image: "",
+      liveUrl: "https://example.com",
+      githubUrl: "https://github.com/AravindkKishnan/AI-LOG-ANALYSER.git",
       featured: true
     }
   ],
@@ -44,7 +46,7 @@ export const portfolioData = {
       degree: "B.E. in Mechanical Engineer",
       institution: "Government College of Engineering ,Bodi",
       period: "2020 - 2024",
-      
+      details: "Graduated with Honors. Specialization in Software Engineering and Data Structures."
     }
   ]
 };
