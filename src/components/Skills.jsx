@@ -6,8 +6,6 @@ export default function Skills() {
 
   const categories = [
     { id: 'frontend', name: 'SKILLS', icon: 'bi-window-stack' },
-    // { id: 'backend', name: 'Backend & APIs', icon: 'bi-server' },
-    // { id: 'devops', name: 'DevOps & Tools', icon: 'bi-tools' }
   ];
 
   return (

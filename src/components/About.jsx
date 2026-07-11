@@ -3,29 +3,16 @@ import { portfolioData } from '../data/portfolioData';
 
 export default function About() {
   return (
-    <section id="about" className="section-padding position-relative">
+    <section id="about" className="section-padding position-relative min-vh-100 d-flex align-items-center">
       <div className="container">
-        <div className="text-center section-title-wrapper">
-          <div className="section-badge mb-2">
-            <i className="bi bi-person-badge"></i> About Me
-          </div>
-          <h2 className="display-5 fw-bold text-white">
-           learning new  <span className="gradient-text">stack-</span>
-          </h2>
-          <p className="text-custom mx-auto" style={{ maxWidth: '650px' }}>
-I believe software engineering blends science with creativity. Writing reliable backend APIs is just as important 
-as designing smooth, responsive interfaces that make technology enjoyable.          </p>
-        </div>
-
-        {/* <div className="row gy-4 align-items-stretch">
-          <div className="col-lg-6"> */}
             <div className="glass-card p-4 p-md-5 h-100 d-flex flex-column justify-content-between">
               <div>
                 <h3 className="h4 text-white fw-bold mb-3 d-flex align-items-center gap-2">
                   <i className="bi bi-terminal text-primary"></i> Software Engineering Philosophy
                 </h3>
                 <p className="text-custom leading-relaxed mb-3">
-                  I believe software engineering is equal parts science and artistry. Writing scalable backend APIs is just as crucial as delivering fluid 60fps frontend interfaces that delight users.
+                 I’m passionate about learning new technologies and exploring how software engineering blends science with creativity. I enjoy building reliable backend APIs as much as designing smooth, responsive interfaces that make technology enjoyable. My goal is to create solutions that are both technically strong and user‑friendly.  
+
                 </p>
                 <p className="text-custom leading-relaxed mb-4">
 As a  graduate, my focus has been on building projects that strengthen my skills in full‑stack development, cloud integration basics, and user‑centric design. 
